@@ -31,3 +31,8 @@ Controleur -> Vue: mesEmpruntsV.php
 Vue --> Navigateur: tableau html\ndes emprunts
 @enduml
 </pre>
+
+## Etapes de réalisation
+1. Afficher des emprunts en dur
+1. Mettre en dur le userId et écrire le dao
+1. Lire le userId en session
