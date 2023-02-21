@@ -23,7 +23,7 @@ Produit via PlantUML, avec le code :
 participant Navigateur
 participant Vue
 
-Navigateur -> Controleur: GET /ouvrages?keyword=expression
+Navigateur -> Controleur: GET /?action=ouvragesParMotsCles\n&keyword=expression
 Controleur -> Controleur: $mots = les mots de expression
 Controleur -> Dao: OuvrageDAO::findByKeywords($mots)
 Dao -> SGBD: SELECT ...
