@@ -12,17 +12,18 @@ Pour savoir où j'en suis, et prolonger mes emprunts sans me déplacer.
 1. Si je confirme, la date de retour est décalée du délai de prêt
 
 ## Diagramme de séquence
-![image](https://user-images.githubusercontent.com/103112465/220300254-b4b9398d-bd93-4e01-b0e7-ad0f916e22e0.png)
+![image](https://user-images.githubusercontent.com/103112465/220393982-0dd1da62-46ec-4dfd-86e1-5daaeb896378.png)
+
  ### code plantuml
 <pre>
 @startuml
 participant Navigateur
 participant Vue
 
-Navigateur -> Controleur: GET /mesEmprunts
-Controleur -> Controleur: récupère lu user en session
+Navigateur -> Controleur: GET /?action=mesEmprunts
+Controleur -> Controleur: récupère le user en session
 Controleur -> Controleur: user est null ?
-Controleur -> Dao: EmpruntDao.\ngetByIdAbonne(userId)
+Controleur -> Dao: EmpruntDao.\ngetByIdAbonne($userId)
 Dao -> SGBD: SELECT ...
 SGBD --> Dao: lignes ou erreur
 Dao --> Controleur: array de lignes $emprunts
