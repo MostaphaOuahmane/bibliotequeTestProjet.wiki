@@ -34,3 +34,9 @@ Controleur -> Vue: ouvragesV.php
 Vue --> Navigateur: tableau html\ndes ouvrages
 @enduml
 </pre>
+
+## Etapes de réalisation
+1. Le contrôleur crée une liste en dur des ouvrages et la vue l'affiche correctement
+1. Il crée en dur une liste de mots cles et la vue les affiche
+1. La dao crée la liste des ouvrages répondant aux mots cles mis en dur
+1. La liste des mot cles est produite par le contrôleur
