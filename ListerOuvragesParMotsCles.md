@@ -14,8 +14,7 @@ En tant que etc
 
 ## Conception
 ### Diagramme de séquence
-
-![ouvrageParMotsClesequence](https://user-images.githubusercontent.com/104059075/220309255-25fef3b2-423b-4b4e-8e3e-e1710b40cda0.png)
+![ouvrageParMotsClesequence](https://user-images.githubusercontent.com/104059075/220373700-2b56c920-6f49-4a3d-8771-2bd9f3d6fa4d.png)
 
 Produit via PlantUML, avec le code :
 <pre>
