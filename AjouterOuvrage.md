@@ -1,5 +1,6 @@
 # Critére d'acceptation
-1 . je séléctionne un auteur parmis ceux qui éxistent
-1 . je peux saisir le titre du texte dans une zone de saisie
+1. les auteur sont affiches dans une liste déroulante (dans un 1er temps)
+1. je peux saisir le titre de l'ouvrage dans une zone de saisie
+1. je dois valider
 1. un message " votre ajouts a bien eté pris en compte "
-1. On peut afficher la liste de tous les ouvrages
+1. Un clic sur un lien affiche la liste des ouvrages de l'auteur
