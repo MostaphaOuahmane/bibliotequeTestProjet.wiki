@@ -9,6 +9,8 @@
 1. Un clic sur un lien affiche la liste des ouvrages de l'auteur
 
 ## Diagramme de sequence
+![newOuvrageSequence](https://user-images.githubusercontent.com/104059075/221835548-f6546141-9a95-484e-9938-ddf011930b8e.png)
+
 <pre>
 @startuml
 participant Navigateur
